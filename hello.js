@@ -2,6 +2,6 @@
 
 console.log("Hello");
 console.log("Giorgi Vashakidze");
-console.log("By end of the course, I want to build my own music Record Label + Distributor Website");
+console.log("By end of the course, I want to build my ownRecord Label + Distributor Website");
 
 
